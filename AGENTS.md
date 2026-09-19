@@ -36,6 +36,9 @@ PASS (>=2 of 3 knn seeds): mean L ≥ tube_depth for 10 consecutive gens with F 
 throughout that window; live census; fruit-forever mean L stays below tube_depth at t=400.
 Extinct cannot PASS.
 
+Origin locked: 0 of 3 k-NN seeds. Extinct after fruit-off. Length never cleared.
+LONG_ARM.md state is halt. Next legal node is none.
+
 Autonomous continue is allowed only along LONG_ARM.md.
 Curiosity is not a transition.
 Unfreezing a diet knob is a halt.

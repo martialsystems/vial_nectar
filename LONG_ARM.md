@@ -6,14 +6,23 @@ Unfreezing a diet knob is a halt.
 
 ## Status
 
-state: origin
-next legal node: origin 3-seed (knn 1 2 3, random 1 2 3, fruit-forever t=400)
+state: halt
+next legal node: none
+
+Origin arm finished. 0 of 3 k-NN seeds. All three extinct after fruit-off
+(last live t=33 to 35). Mean L stayed near 0.20. tube_depth=1.00 never cleared.
+p_reach=0. circuit=stub. Random 1 to 3 died the same way. Fruit-forever t=400
+mean L=0.2205, max L=0.599.
+
+PASS requires >=2 of 3. This is a fail. Do not add a short source. No plant
+tube_depth evolution on this tree.
+
+A later question is a new repo or a named lock, not a flag pile.
 
 Do not pin GraphForge.
 Do not add a kinship cap.
 Do not restamp fly_vial `e2e22b7`.
 Do not restamp fly_climax or the P1/mAL slice.
-Plant tube_depth evolution is a later git, not a flag.
 
 ## Frozen diet
 

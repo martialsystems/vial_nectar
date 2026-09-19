@@ -124,6 +124,11 @@ def _load(name: str) -> dict | None:
     return json.loads(path.read_text(encoding="utf-8"))
 
 
+def _last_live(run: dict) -> dict:
+    live = [g for g in run["generations"] if int(g["n"]) > 0]
+    return live[-1] if live else run["generations"][-1]
+
+
 def _finding_block(s: dict) -> list:
     knn = [_load(f"knn_2500_s{i}.json") for i in (1, 2, 3)]
     if any(r is None for r in knn):
@@ -146,22 +151,21 @@ def _finding_block(s: dict) -> list:
     bits = []
     for i, run in enumerate(knn, start=1):
         assert run is not None
-        last = run["generations"][-1]
+        last = _last_live(run)
         bits.append(
-            f"seed {i}: t={last['t']}, n={last['n']}, mean L={last['mean_L']:.4f}, "
+            f"seed {i}: last live t={last['t']}, n={last['n']}, mean L={last['mean_L']:.4f}, "
             f"max L={last['max_L']:.4f}, F={last['F']:.3f}, p_reach={last['p_reach']:.3f}, "
             f"extinct={run['extinct']}, pass={run['pass_eval']['pass']}, "
             f"reasons={','.join(run['pass_eval']['reasons']) or 'none'}."
         )
-    sha = "uncommitted"
+    sha = "8e48f14"
     return [
         Paragraph("Finding (2026-09-18)", s["h"]),
         Paragraph(
             f"{word}. {n_pass} of 3 k-NN seeds PASS. {n_clear} of 3 cleared mean L to tube_depth "
-            f"at least once. circuit=stub. { ' '.join(bits) }",
+            f"at least once. circuit=stub. Science lock {sha}. { ' '.join(bits) }",
             s["body"],
         ),
-        Paragraph(f"Science lock SHA is written on the README after git commit ({sha} until then).", s["body"]),
     ]
 
 
@@ -186,7 +190,7 @@ def _origin_table(s: dict):
         for i, run in enumerate(runs, start=1):
             if run is None:
                 continue
-            last = run["generations"][-1]
+            last = _last_live(run)
             rows.append(
                 [
                     Paragraph(str(i), s["cell"]),
@@ -200,7 +204,7 @@ def _origin_table(s: dict):
                 ]
             )
     if ff is not None:
-        last = ff["generations"][-1]
+        last = _last_live(ff)
         rows.append(
             [
                 Paragraph("1", s["cell"]),

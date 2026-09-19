@@ -20,6 +20,9 @@ def test_readme() -> None:
     assert "circuit=stub" in text or "circuit is stub" in text
     assert "MN9+MN2+MN6+MN8" in text or "MN9+MN2" in text
     assert "e2e22b7" in text
+    assert "0 of 3" in text
+    assert "No." in text
+    assert "circuit=stub" in text
     assert ".venv/bin/python -m pytest" in text
     assert "12835f747d6360781f3cc7f91f243178" in text
     assert "[Fly research index](" in text
