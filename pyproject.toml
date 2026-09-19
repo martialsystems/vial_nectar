@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vial-nectar"
+version = "0.1.0"
+description = "Closed-vial fly engine: costly long proboscis vs fixed long-neck nectaries"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Martial Systems LLC" }]
+dependencies = ["numpy>=1.26"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "reportlab>=4.0", "pypdfium2>=4.0"]
+plot = ["matplotlib>=3.8"]
+
+[project.scripts]
+vial-nectar = "vial_nectar.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "."]
+testpaths = ["tests"]
