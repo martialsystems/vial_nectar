@@ -2,7 +2,7 @@
 
 In a closed arena of N=10,000 diploid flies, sexes split, pairing as fly_vial (k=3 assortative unless I say random), with fruit off and the only caloric reward a compound that exists only at the bottom of fixed long-neck nectaries, does mean proboscis length reach ≥ tube_depth and stay there with F ≤ 0.25 on ≥2/3 seeds?
 
-No. 0 of 3 k-NN seeds. All three extinct after fruit-off (last live t=33 to 35). Mean L stayed near founder labellum 0.20. Max L never reached tube_depth=1.00. p_reach=0. circuit=stub. Random arms died the same way (last live t=36 to 37). Fruit-forever t=400: n=12,000, mean L=0.2205, max L=0.599, still below depth. Science lock `8e48f14`.
+No. 0 of 3 k-NN seeds. All three extinct after fruit-off (last live t=33 to 35). Mean L stayed near founder labellum 0.20. Max L never reached tube_depth=1.00. p_reach=0. circuit=stub. Random arms died the same way (last live t=36 to 37). Fruit-forever t=400: n=12,000, mean L=0.2205, max L=0.599, still below depth. Science lock `afb7704`.
 
 Parent measurement: [fly_vial](https://github.com/martialsystems/fly_vial) `@e2e22b7`. Sibling kitchens: [vial_culex](https://github.com/martialsystems/vial_culex), [vial_handoff](https://github.com/martialsystems/vial_handoff). Not an arm on [vial_sanguis](https://github.com/martialsystems/vial_sanguis). PER motors: Schwarz et al. (2017), MN9+MN2+MN6+MN8. MN9 alone is not success (Gordon & Scott, 2009, is the rostrum-lift subprogram).
 

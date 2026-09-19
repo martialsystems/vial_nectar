@@ -158,7 +158,7 @@ def _finding_block(s: dict) -> list:
             f"extinct={run['extinct']}, pass={run['pass_eval']['pass']}, "
             f"reasons={','.join(run['pass_eval']['reasons']) or 'none'}."
         )
-    sha = "8e48f14"
+    sha = "afb7704"
     return [
         Paragraph("Finding (2026-09-18)", s["h"]),
         Paragraph(
