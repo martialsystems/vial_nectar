@@ -1,0 +1,16 @@
+question: In a closed arena of N=10,000 diploid flies, sexes split, pairing as fly_vial (k=3 assortative unless I say random), with fruit off and the only caloric reward a compound that exists only at the bottom of fixed long-neck nectaries, does mean proboscis length reach ≥ tube_depth and stay there with F ≤ 0.25 on ≥2/3 seeds?
+falsifier: "at least 2 of 3 k-NN seeds with mean L >= tube_depth=1.00 and F <= 0.25"
+object: unconstrained evolutionary toy
+status: Halt
+system: N=10000; t_starve=5; tube_depth=1.00; L0=0.20; circuit=stub
+data_version: closed-form QTL vial; PER motors as labels (Schwarz 2017)
+neuron_table: named types only; circuit=stub
+dynamics: closed-form QTL; stub circuit
+rng: numpy.random.default_rng(seed)
+n_seeds: 3
+n_meaning: PASS requires at least 2 of 3 k-NN seeds; 0 of 3 is a fail
+locked_metric: 0 of 3; extinct t=33 to 35; mean L near 0.20; science afb7704
+pre_specified: false
+science_lock: afb7704
+parent_sha: "e2e22b7"
+reduction: templates not stepper; MN9 alone is not success

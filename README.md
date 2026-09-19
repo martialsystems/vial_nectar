@@ -26,6 +26,20 @@ None reached the tube. None were fallback-dominated (no kinship cap). PASS requi
 
 Findings PDF: `docs/vial-nectar-findings.pdf` (APA references: Schwarz et al., 2017; Gordon & Scott, 2009).
 
+## Methods card
+
+Copied from `METHODS.yaml`.
+
+| Field | Value |
+|-------|-------|
+| Object | unconstrained evolutionary toy |
+| Status | Halt |
+| Falsifier | at least 2 of 3 k-NN seeds with mean L >= tube_depth=1.00 and F <= 0.25 |
+| n / seeds | PASS requires at least 2 of 3 k-NN seeds; 0 of 3 is a fail |
+| Science lock | `afb7704` |
+| Pre-specified | false |
+
+
 ## How to run
 
 ```text
@@ -42,6 +56,8 @@ python3.12 -m venv .venv
 | Path | Role |
 |------|------|
 | `src/vial_nectar/` | config, genome, diet, plants, circuits, fitness, mating, inheritance, population, metrics, cli |
+| `METHODS.yaml` | Methods card |
+| `CITATION.cff` | Citation file; DOI empty until a deposit exists |
 | `AGENTS.md` | Five laws. VBD gate. No GraphForge. Energy patch. |
 | `LONG_ARM.md` | origin fail; next legal node: none |
 | `tests/` | five laws, PER conjunction, length cost, fruit-forever, origin locks |
