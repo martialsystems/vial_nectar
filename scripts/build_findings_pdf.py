@@ -25,7 +25,12 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 
 from vial_nectar import QUESTION  # noqa: E402
-from vial_nectar.citations import GORDON_SCOTT_2009_APA, SCHWARZ_2017_APA  # noqa: E402
+from vial_nectar.citations import (  # noqa: E402
+    BERG_2026_APA,
+    DORKENWALD_2024_APA,
+    GORDON_SCOTT_2009_APA,
+    SCHWARZ_2017_APA,
+)
 
 OUT = ROOT / "docs" / "vial-nectar-findings.pdf"
 DATE = "2026-09-18"
@@ -245,6 +250,10 @@ def build() -> Path:
             "(MN9+MN2+MN6+MN8), fly_vial k=3 pairing, n=10,000, F bar 0.25, circuit=stub.",
             s["body"],
         ),
+        Paragraph(
+            "2026-09-20: FlyWire and MaleCNS sources added. PER citations unchanged.",
+            s["body"],
+        ),
         Paragraph("Question", s["h"]),
         Paragraph(QUESTION, s["body"]),
         Paragraph("PER readout (2026-09-18)", s["h"]),
@@ -284,6 +293,8 @@ def build() -> Path:
     story.extend(
         [
             Paragraph("References", s["h"]),
+            Paragraph(BERG_2026_APA, s["ref"]),
+            Paragraph(DORKENWALD_2024_APA, s["ref"]),
             Paragraph(GORDON_SCOTT_2009_APA, s["ref"]),
             Paragraph(SCHWARZ_2017_APA, s["ref"]),
         ]

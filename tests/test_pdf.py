@@ -29,6 +29,9 @@ def test_findings_pdf_apa() -> None:
     assert SCHWARZ_2017_APA.split("https://")[0].strip()[:40] in text.replace("\n", " ")
     assert "10.7554/eLife.19892" in text
     assert "10.1016/j.neuron.2008.12.033" in text
+    assert "10.1038/s41586-024-07558-y" in text
+    assert "10.1016/j.cell.2026.08.015" in text
+    assert "2026-09-20" in text
     assert "Schwarz, O., Bohra, A. A., Liu, X., Reichert, H., VijayRaghavan, K.," in text.replace("\n", " ")
     assert "Gordon, M. D., & Scott, K. (2009)" in text.replace("\n", " ")
     assert "e2e22b7" in text
