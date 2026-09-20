@@ -32,6 +32,10 @@ def test_findings_pdf_apa() -> None:
     assert "10.1038/s41586-024-07558-y" in text
     assert "10.1016/j.cell.2026.08.015" in text
     assert "2026-09-20" in text
+    assert "No AI tool is an author" in text
+    assert "10.5281" not in text
+    assert "afb7704" in text
+    assert "swh:1:snp:02586f7ce7a7c59872237657dd3c1831da135930" in text
     assert "Schwarz, O., Bohra, A. A., Liu, X., Reichert, H., VijayRaghavan, K.," in text.replace("\n", " ")
     assert "Gordon, M. D., & Scott, K. (2009)" in text.replace("\n", " ")
     assert "e2e22b7" in text

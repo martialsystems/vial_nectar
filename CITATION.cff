@@ -1,13 +1,17 @@
 cff-version: 1.2.0
 title: vial_nectar
-message: If you use this locked split, cite the science-lock commit.
+message: If you use this locked split, cite commit afb7704. There is no DOI yet.
 type: software
 authors:
   - name: Martial Systems LLC
 license: MIT
 repository-code: https://github.com/martialsystems/vial_nectar
-url: https://gist.github.com/martialsystems/12835f747d6360781f3cc7f91f243178
+url: https://github.com/martialsystems/vial_nectar/tree/afb7704
 abstract: >
   0 of 3 k-NN. Extinct after fruit-off. tube_depth=1.00 never cleared. Halt.
-version: "0.1.0"
+version: "afb7704"
 date-released: "2026-09-19"
+identifiers:
+  - type: swh
+    value: "swh:1:snp:02586f7ce7a7c59872237657dd3c1831da135930"
+    description: Software Heritage snapshot of martialsystems/vial_nectar
