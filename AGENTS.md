@@ -1,6 +1,6 @@
 # Agent notes: vial_nectar
 
-MIT. Closed-form NumPy generation engine. Not a fork of vial_sanguis, vial_sanguis2, vial_morsus, vial_culex, or vial_handoff.
+MITNC-1.0. Closed-form NumPy generation engine. Not a fork of vial_sanguis, vial_sanguis2, vial_morsus, vial_culex, or vial_handoff.
 
 Question: In a closed arena of N=10,000 diploid flies, sexes split, pairing as fly_vial (k=3 assortative unless I say random), with fruit off and the only caloric reward a compound that exists only at the bottom of fixed long-neck nectaries, does mean proboscis length reach ≥ tube_depth and stay there with F ≤ 0.25 on ≥2/3 seeds?
 

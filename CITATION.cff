@@ -4,7 +4,7 @@ message: If you use this locked split, cite commit afb7704. There is no DOI yet.
 type: software
 authors:
   - name: Martial Systems LLC
-license: MIT
+license-url: "https://github.com/martialsystems/vial_nectar/blob/main/LICENSE"
 repository-code: https://github.com/martialsystems/vial_nectar
 url: https://github.com/martialsystems/vial_nectar/tree/afb7704
 abstract: >

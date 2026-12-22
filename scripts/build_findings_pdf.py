@@ -117,7 +117,7 @@ def _page(canvas, doc) -> None:
     canvas.setFillColor(colors.HexColor("#666666"))
     canvas.setFont("Times-Roman", 8)
     canvas.drawString(0.7 * inch, y, "Martial Systems LLC")
-    canvas.drawCentredString(width / 2.0, y, "Copyright (c) 2026 Martial Systems LLC. MIT.")
+    canvas.drawCentredString(width / 2.0, y, "Copyright (c) 2026 Martial Systems LLC. MITNC-1.0.")
     canvas.drawRightString(width - 0.7 * inch, y, str(doc.page))
     canvas.restoreState()
 
